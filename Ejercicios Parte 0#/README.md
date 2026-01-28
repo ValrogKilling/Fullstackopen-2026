@@ -1,7 +1,3 @@
-# Soluciones - Parte 0 (Full Stack Open)
-
-Este repositorio contiene los diagramas solicitados para los fundamentos de las aplicaciones web.
-
 ## Ejercicio 0.4: Nueva nota (Versión Tradicional)
 Cuando se crea una nota, el servidor fuerza una redirección y el navegador recarga todo.
 
@@ -37,4 +33,4 @@ sequenceDiagram
     browser->>server: GET [https://studies.cs.helsinki.fi/exampleapp/data.json](https://studies.cs.helsinki.fi/exampleapp/data.json)
     activate server
     server-->>browser: [{ "content": "The Elder Scrolls", "date": "2026-01-28" }, ... ]
-    deactivate servers
+    deactivate server
