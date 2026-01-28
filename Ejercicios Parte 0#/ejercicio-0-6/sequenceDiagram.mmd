@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant browser
+    participant server
+
+    Note right of browser: The user writes and do click in "Save"
+    Note right of browser: The JS code captures the event and adds the note to the local list
+
+
+    browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note_spa
+    activate server
+    Note left of server: The server saves the note in the JSON/DB
+    server-->>browser: HTTP 201 Created (JSON success)
+    deactivate server
+
+    Note right of browser: The browser executes the callback function that renders the notes without reloading the page
